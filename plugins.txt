@@ -383,6 +383,7 @@
 404-redirection-manager
 404-redirector
 404-redirects-fixer-for-seo-pass
+404-rescue
 404-search-to-email
 404-silent-salesman
 404-simple-redirect
@@ -860,6 +861,7 @@ abmsense
 abn-lookup-for-gravity-forms
 abogo-booking
 abol-booking-widget
+abonix-for-mollie
 abood-ai-agent-widget
 abooze-home-slideshow
 abooze-slideshow
@@ -1214,6 +1216,7 @@ accountsbuddy-simple-accounting
 accredible-certificates
 accredible-learndash-add-on
 accu-auto-backup
+accueilo
 accumulus-subscription-commerce
 accurate-form-data-real-time-form-validation
 accurate-google-analytics
@@ -3852,6 +3855,7 @@ advisers-contacts
 advision-private-area
 advisorppc
 advisors-assistant-forms
+advisorsuite-financial-lite
 advisorsuite-insurance-lite
 advisr-toolbox
 advocacy-manager-parliamentary-directory
@@ -4322,6 +4326,7 @@ agenticdaisy-calendar
 agentictrack-agent-readiness-for-woocommerce
 agentimus
 agentinstore
+agentisend
 agentivo-chatbots
 agentix-ia-chatbot-ai-customer-support
 agentixhub-chat
@@ -4557,6 +4562,7 @@ ai-color-palette-generator
 ai-comment-creator
 ai-comment-guard
 ai-conduit
+ai-connector-for-token-harbor
 ai-consigliere
 ai-contact-form
 ai-contact-us
@@ -4709,6 +4715,7 @@ ai-provider-for-deapi
 ai-provider-for-deepseek
 ai-provider-for-exo
 ai-provider-for-fal-ai
+ai-provider-for-fireworks-ai
 ai-provider-for-github-models
 ai-provider-for-google
 ai-provider-for-groq
@@ -5511,6 +5518,7 @@ alf-disable-product-for-woocommerce
 alfa-slider
 alfacoins-for-woocommerce
 alfeizar-group-activity-alerts-for-buddypress
+alfeizar-invoices-for-woocommerce
 alfeizar-learnpress-invoices
 alfeizar-private-messages
 alfie-productfeedtool
@@ -5533,6 +5541,7 @@ algori-image-video-slider
 algori-pdf-viewer
 algorithmia
 algoritmi-assist
+algoritmik-open-file-library
 algoshop-ai-sales-chatbot
 alharthiweb-3d-product-viewer
 alharthiweb-admin-organizer
@@ -6102,6 +6111,7 @@ altscribe
 altstats
 alttag-csv-importer
 alttext-ai
+alttexter
 alttextify-ai-alt-text
 alttextlab
 alttextmagic
@@ -6693,6 +6703,7 @@ angellist
 angerratt-se-for-woocommerce
 angie
 angift
+ango-crm-connection-for-bitrix24-for-woocommerce
 ango-scroll-analytics
 angry-bloat-cleaner-for-woocommerce
 angry-creative-logger
@@ -6715,6 +6726,7 @@ anilibrary
 anilsuwal-admin-shortcuts
 anilsuwal-botgate
 anilsuwal-pageschema-studio
+anilsuwal-store-locator
 anim8
 animal-captcha
 animal-rights-news
@@ -7165,6 +7177,7 @@ anywp-mailchimp
 anywp-twitter
 anywp-weather
 ao-lfsmanager
+ao-mailer
 aoc-multiple-post-images
 aodn-changelog-logger
 aoedia
@@ -8423,6 +8436,7 @@ aspose-pdf-exporter
 aspose-pdf-importer
 asps-check-referrer
 asps-launch-button
+asquo-chat
 asr-google-map
 asr-verify-code
 assemblage
@@ -11629,6 +11643,7 @@ bazaarspot
 bazantik-photo-gallery
 bazario
 bazarranet-export-for-woocommerce
+bazeta-home-valuation
 bazingaworld-recurring-events-calendar
 bazo
 bazoom-article-publisher
@@ -11932,6 +11947,7 @@ bcv-short-url
 bd-address-fields-for-woocommerce
 bd-buttons
 bd-courier-order-ratio-checker
+bd-eu-guarantee-labels-manager
 bd-hit-counter
 bd-login-page-customizer
 bd-maniac-widget
@@ -12145,6 +12161,7 @@ beehive-analytics
 beek-widget-extention
 beeketing-for-woocommerce
 beeking-search
+beeladybug
 beeliked-microsite
 beeline
 beem-sms
@@ -12496,6 +12513,7 @@ betaout-postrating
 betaxol-audience-insights
 bethel-admin
 bethemesme
+betloy-booking-code-converter
 betpress
 betta-boxes-cms
 betta-comments
@@ -13350,6 +13368,7 @@ bitvolo-trustless-crypto-payment-gateway
 bitvolution-image-galleria
 bitwall
 bitwords-io
+bitzsearch
 bivrost-360webplayer
 biwem-search-autocomplete-for-woocommerce
 bix-ai-writer
@@ -13835,6 +13854,7 @@ blockive-premium-addon-for-block
 blocklane
 blocklayouts
 blocklayouts-hover-color-controls
+blocklens-block-usage-finder
 blocklingo
 blockloom
 blockly
@@ -14218,6 +14238,7 @@ blogwired-gateway
 blogwolf
 blogy-ai-cmo
 blogy-ai-connector
+blokbay-crypto-gateway
 blokino
 blokko-payments
 bloks-landing-page
@@ -14640,6 +14661,7 @@ book-showcase
 book-surfer
 book-widget
 book-with-schedulo
+book-your-calendar
 bookable-events
 bookable-schedule-widget
 bookacamp
@@ -15041,6 +15063,7 @@ botdetect-wp-captcha
 botdolphin-ai-chatbot
 botelix
 botermin-ai-chatbot-booking
+boternity-agent-ready
 botfaqtor-code
 botfend-anti-bot-firewall
 botfirewall
@@ -15184,6 +15207,7 @@ boxy-woocommerce-custom-redirect-after-checkout
 boxybird-last-login
 boxyfy
 boxzilla
+boyarkin-image-audit-replacement
 boz-prod-woocommerce-hipay-wallet-pro
 boze-systems-password-visibility-toggle
 bozor-bot
@@ -16160,6 +16184,7 @@ btn-admin-login-customizer-pro
 btn-admin-restrictor
 btnbuddy-dynamic-floating-button
 btranslator
+btrust-print-shipping-labels-for-woocommerce
 btses-crypto-widget
 bttlive
 btw-admin-boost
@@ -16819,6 +16844,7 @@ bulkpublish
 bulks-internal-links-updater
 bulksmsplans-sms-notifications
 bulksweep-bulk-deleter
+bulktab
 bulktree
 bulkwise
 bulky-bulk-edit-products-for-woo
@@ -16987,6 +17013,7 @@ businesscard2-card
 businesscentralconnector
 businessconsent
 businessdex-extensions
+businessglut
 businessleague-marketing
 businessmonitor-reviewfeed
 businessonbot
@@ -17043,6 +17070,7 @@ buttons-widgets-for-elementor
 buttons-with-style
 buttons-x
 buttonz
+buum-for-woocommerce
 bux-digital-gateway
 bux-woocommerce
 buy-a-brick
@@ -17899,6 +17927,7 @@ captain-social-review
 captain-typekit
 captain-up
 captain-widgets-kit
+captainbrew
 captainform
 captch-me
 captcha
@@ -18055,6 +18084,7 @@ cardlesspay-by-cardless-paytech
 cardojo-lite
 cardoza-3d-tag-cloud
 cardoza-ajax-search
+cardoza-chatbot
 cardoza-facebook-like-box
 cardoza-hybrid-search
 cardoza-twitter-box
@@ -19577,6 +19607,7 @@ cg-events
 cg-scroll-to-top
 cga-plugin-helper
 cgc-maintenance-mode
+cgfa-instant-search
 cgm-event-calendar
 cgml
 cgpa-calculator
@@ -19697,6 +19728,7 @@ change-mail-sender-email-and-name
 change-media-parent
 change-memory-limit
 change-my-admin-login-logo
+change-my-host-pre-migration-speed-check
 change-my-login
 change-number-products-per-page
 change-og-url-to-http
@@ -20033,6 +20065,7 @@ chatolia
 chatonbo-ai-chatbot
 chatpay-gateway-for-bale
 chatperk
+chatpilot-ai-chatbot-widget
 chatpiper
 chatpirate
 chatpirate-live-chat-for-woocommerce
@@ -20760,6 +20793,7 @@ citecue-ai-auto-fix
 cited-pages
 citedby-seo-fields
 citedon-connector
+citedshelf
 citedshop
 citedspy
 citehq
@@ -22253,6 +22287,7 @@ codexcr-ai-publisher
 codexfree
 codexin-image-gallery
 codexshaper-framework
+codexta-assistant
 codiecool-action-guard-ai-agents
 codiecool-site-assistant
 codiepress-cart-rewards
@@ -22383,6 +22418,7 @@ coinqvest
 coinqvest-for-woocomerce
 coinqvest-for-woocommerce
 coinremitter-crypto-payment-gateway
+coins-auto-pay
 coins-metadata
 coins-pay-for-woocommerce
 coinscribble-integration
@@ -23881,6 +23917,7 @@ contactpage
 contactpress
 contacts-bmlt
 contacts-in-mautic
+contacts-website-chat
 contactsheets-lite
 contactsync-integration-of-google-contacts-for-woocommerce
 contactum
@@ -24618,6 +24655,7 @@ cookiescontrol-spanish-rules
 cookieshift-cookie-consent-banner-compliance-manager
 cookiesregtech
 cookiestart
+cookiesure
 cookietractor
 cookietrix
 cookietrust
@@ -24727,6 +24765,7 @@ coppermine-badge
 coppermine-badge-widget
 coppermine-integration
 coppermine-last-added
+copperquill-card-price-sync
 copperx
 coptic-orthodox-lectionary
 copuloo
@@ -24828,6 +24867,7 @@ coral-remote-images
 coralcdn
 coralpay-gateway-for-woocommerce
 corantr-media-desk
+corantr-postbag
 corbit-sms-for-elementor-forms
 corbit-sms-for-woocommerce
 corbit-sms-form-notifications
@@ -25277,6 +25317,7 @@ court-reservation
 courtesy-link-notification-tool
 courtora-smart-court-booking
 courtyard-ai
+cove-faq
 cover-artist
 cover-crossfade-background
 cover-flow-fx
@@ -25348,6 +25389,7 @@ cozy-addons
 cozy-admin-theme
 cozy-essential-addons
 cozy-rental-catalog
+cozzetto-toctou-guard
 cp-analytics-pro
 cp-appointment-calendar
 cp-author-online
@@ -25758,6 +25800,7 @@ cresta-posts-box
 cresta-smart-sell
 cresta-social-share-counter
 cresta-whatsapp-chat
+crestaproject-cart-recovery
 crestock-image-plugin
 creta-testimonial-showcase
 crewcommerce
@@ -25837,6 +25880,7 @@ crmpress
 crmpro-importer
 crmwg
 crmzt-integration-with-zoho-for-gravity-forms
+cro-buddy
 croatian-payment-slip-generator-for-woocommerce
 croatian-shipping-for-woocommerce
 croatrip-booking
@@ -26099,6 +26143,7 @@ cryptoniann-tools
 cryptoniq-lite
 cryptonix-for-woocommerce
 cryptonly-crypto-payment-gateway-for-woocommerce
+cryptonly-crypto-payments-for-fluentcart
 cryptopanel-payment-gateway-for-woocommerce
 cryptopay-gateway-for-armember
 cryptopay-gateway-for-cf7
@@ -26669,6 +26714,7 @@ custom-author-byline
 custom-author-permalink
 custom-auto-featured-image
 custom-availability-for-woocommerce
+custom-availability-messages-for-woocommerce
 custom-avatars
 custom-avatars-for-comments
 custom-awurudu-flakes
@@ -27312,6 +27358,7 @@ custom-profile-filters-for-buddypress
 custom-profile-picture
 custom-progress-bar
 custom-qr-code-generator
+custom-quantity-selector-for-woocommerce
 custom-query-fields
 custom-query-shortcode
 custom-range-terms
@@ -27619,7 +27666,9 @@ customer360-chat-widget
 customer360-web-widget
 customerclub
 customerdash-for-easy-digital-downloads
+customerdock-ai-chatbot-lead-forms
 customereagle-chat-widget
+customergpt
 customericare-livechat
 customerlabs-actionrecorder
 customerly
@@ -27903,6 +27952,7 @@ cybexsoft-smtp
 cybo-advanced-field-engine
 cybokron-advanced-widget-visibility
 cybokron-consent-manager-translations-yootheme
+cybono-connector
 cybook-bookeen-widget
 cybozu-wp-to-kintone
 cybreed
@@ -27969,6 +28019,7 @@ czater-pl
 czatowy-ai-shopping-assistant
 czech-company-validator
 czech-qr-code-bank-transfer-payment-for-woocommerce
+czujka-podatnosci
 d-bargain
 d-censorship
 d-climbss-english-spam-block
@@ -28820,6 +28871,7 @@ dbm-sonia-shop-assistant
 dbmaker
 dbmovies
 dboptimizer
+dbotec-hosted-checkout-for-mpgs
 dbox-slider-lite
 dbpcloudwp
 dbpedia-details
@@ -29188,6 +29240,7 @@ deepmarkit-gamify
 deepnet
 deepsmith-connector
 deerwood-country-access
+deevulga
 deevvi-detector
 deezer-monotitre
 deezer-widget
@@ -29812,6 +29865,7 @@ desktop-mode
 desktopserver
 desku-livechat-ai-chatbot
 deskus
+deskwoot
 desperado-house-device-service-portal
 desperado-house-product-sync-for-pik
 desperado-product-inquiry-buttons
@@ -29994,6 +30048,7 @@ devforge-admin-toolkit
 devformatter
 devgirl-countdown-clock
 devgirl-reviews-slider
+devguard-website-protection
 deviant-thumbs
 deviantart-last-deviation
 deviantart-muro
@@ -30029,6 +30084,7 @@ devkull-crm-sync-salesforce
 devlab-comment-shutoff
 devlab-image-alt
 devlab-maintenance-mode
+devlab-noindex-toggle
 devlab-open-graph
 devlab-tag-dock
 devlab-woocommerce-dynamic-pricing-wpml-fixer
@@ -30481,6 +30537,7 @@ digital-island-live-shipping-rates-dhl-express
 digital-leap-user-profile-ux
 digital-license-manager
 digital-lottery
+digital-malayali-header-footer
 digital-mandate-for-subscriptions
 digital-mandate-for-woocommerce
 digital-marketing-agency-templates-for-elementor
@@ -30521,6 +30578,7 @@ digitalcube-popup-builder
 digitaldive-edge-cache-cloudflare
 digitaldot-cache-manager-for-redis
 digitaldot-diagnostics-export-for-query-monitor
+digitaldot-preferred-sources-for-google
 digitalezen-antispam-shield-for-cf7
 digitalfemsa-payment-gateway
 digitalindo-mcp-claude
@@ -32371,6 +32429,7 @@ dpiordie
 dplab-pagestudio
 dplayer
 dplayer-for-wp
+dpls-migration-backup
 dpls-schema-ai
 dpmla-zero-bloat-chat-button
 dpnews
@@ -32670,6 +32729,7 @@ dropit-deliver-with-ease
 droplark
 dropleather-for-woocommerce
 droplist-filter
+droplopay-for-woocommerce
 dropndot-ai-content-checker
 dropndot-ai-content-custom-fields
 dropndot-article-duplicator
@@ -32703,6 +32763,7 @@ dropui
 dropularrss
 dropwp-disable-products
 dropwp-generator
+drovne-fitment-for-woocommerce
 drovne-parcel-for-gls-italy
 drovne-price-insight-for-woocommerce
 drovne-rocca
@@ -32980,6 +33041,7 @@ dutch-provinces-for-woocommerce
 dutch-syrian-refugee-info-slider
 dutchdate
 dutify-duty-tax-for-woocommerce
+dutiwise
 dutycalculator-calculate-charge-import-duty-taxes-at-checkout
 duva-mail
 dux-connector-for-woocommerce
@@ -33439,6 +33501,7 @@ e-solat
 e-stock-manager
 e-strix-allegro-symc
 e-talk-merchant-gateways
+e-toolkit-form-builder
 e-transactions-wc
 e-transfer-gateway
 e-unlocked-student-result
@@ -35080,6 +35143,7 @@ ecommerce-wd
 ecommerce24-woocommerce
 ecommerce4wp-extra
 ecommpay-payments
+ecomness-for-woocommerce
 ecomnest-name-personalizer
 ecomotriz-buscador-de-gasolineras
 ecomp-brazilian-checkout-fields
@@ -36649,6 +36713,7 @@ embedpress
 embedquiz
 embedr-oembed
 embeds-for-proven-expert
+embeds-for-substack
 embedstories
 embedtables-embed-google-sheets-on-a-website
 embedtweet
@@ -37430,6 +37495,7 @@ era-markdown-importer
 era-media-usage-finder
 era-webp-bulk-optimizer
 eraclito-limit-product-quantity
+eraclito-stampa-ordine-pdf
 erana-icons-font-for-visual-composer
 erapex-shipping
 erated-woocommerce
@@ -40634,6 +40700,7 @@ feedmarquee
 feedme
 feedmenow
 feedmonster-for-wordpress
+feednetic
 feednu
 feedo
 feedonly
@@ -41179,6 +41246,7 @@ find-us-on-facebook
 find-your-fit
 find-your-reps
 find-your-team
+finda-pro-widget
 findabookclub-reading-list
 findalo
 findaroo
@@ -41298,6 +41366,7 @@ firmasite-theme-enhancer
 firmeinfo-ro-for-woocommerce
 firnovex-sync-for-activecampaign
 firsencode-network-users
+firsencode-order-notifications
 first-8-marketing-crm-analytics
 first-coat
 first-comment-redirect
@@ -42013,6 +42082,7 @@ flipbox-builder
 flipdish-ordering-system
 flipdown
 flipem
+flipfield-filters
 flipgorilla-embed
 flipit-coupon-creator
 flipkart-for-wordpress
@@ -42512,6 +42582,7 @@ folderbloom-embed
 folderei
 folderforge
 folderify
+folderit-embed
 folderit-forms
 folderly
 folderra-smart-folder-organizer
@@ -43226,6 +43297,7 @@ formtrail-inbox
 formula-1-countdown-widget
 formula04-site-lock
 formula04-woocommerce-quick-window
+formulab-supplylens-for-woocommerce
 formular-af-citizenone-journalsystem
 formularer-for-awork-one
 formulario-de-inscricao-grupo-prominas
@@ -43240,6 +43312,7 @@ formvexa-form-builder
 formvue-lead-capture
 formwake-for-hubspot
 formwandler-notifications
+formwright
 formx
 formyar
 formzap-mailchimp-cf7
@@ -43648,6 +43721,7 @@ freecharge-pay-woo
 freechatbots
 freecontactformdotcom
 freedam-web-notices
+freeday-vietnam-address
 freedom-of-information
 freedom-permalinks
 freedom-podcasting
@@ -45828,6 +45902,7 @@ geotagmapper
 geotagphoto
 geotargeting
 geotheme-advance-search-widget
+geotint
 geotrack
 geotrixe-content-protector-watermarker
 geoudit
@@ -46126,6 +46201,7 @@ getyouridx
 getzita-chat-booking
 gev-email-validator
 geweb-ai-search
+gewerbejobs24-stellen
 gex-ratings-facepunch-style
 gexiro-content-protection
 gezuar-festen-e-flamurit
@@ -46430,6 +46506,7 @@ gigatoolscron
 gigaweb-e-invoicing-bridge-for-woocommerce
 gigbuilder-widgets
 giggal-email-verifier
+giggletime-joke-of-the-day
 gigicoco
 gigihawley-conflict-check-for-woocommerce
 gigl-delivery
@@ -46485,6 +46562,7 @@ gist-github-shortcode
 gist-shortcode
 gist-sidebar-widget
 gisted
+gistful-for-github
 gisthub
 gistmag-alt-text-generator
 gistr
@@ -46626,6 +46704,7 @@ gleam
 gleam-for-elementor
 gleam-shortcodes
 gleap
+glibiq-icons
 glider-universal-hacker-emblem
 glidy-addons-for-elementor
 gliffy-plugin-for-wordpress
@@ -46643,6 +46722,7 @@ glindr
 glinzy
 glisper-connector
 glissando
+glisscart-cart-drawer
 glitch-authenticator
 glitch-profile-widget
 glitchpin
@@ -47117,6 +47197,7 @@ good-bad-comments
 good-foot-delivery
 good-gallery
 good-garage-scheme
+good-gosh-ad-break-even-calculator
 good-karma
 good-loop-ad-widget
 good-morning-planet
@@ -48777,6 +48858,7 @@ guarantee-box
 guard
 guard-dog
 guardafoto
+guardbee
 guardforge
 guardgiant
 guardian-conflict-detector-safe-updates
@@ -49199,6 +49281,7 @@ hamelp
 hameslack
 hamethread
 hametupack
+hamgoo-live-chat
 hami-seo
 hamid
 hamidkhan-product-image-alt-checker
@@ -50113,6 +50196,7 @@ hetjens-expiration-date
 hetjens-feed-redirect
 hetjens-mediarss
 hetjens-registered-only
+hetkeni-booking
 hetzner-online-cloud-control
 heureka
 heurilens-ux-analyzer
@@ -50736,6 +50820,7 @@ hitmeter-counter
 hitmind-ai-crawler-check
 hitmind-striking-distance-keywords
 hitmouse
+hitokoto-update-connector
 hitpay-payment-gateway
 hits-counter
 hits-ie6-pngfix
@@ -51344,6 +51429,7 @@ howdy-tweaks
 howdy-world
 howescape-scout-book-label-print
 howescape-unity3d-webgl
+howmuchworks-calculators
 howseen
 howsit
 howu-user-insight
@@ -53993,6 +54079,7 @@ information-for-help
 information-reel
 informational-popup
 informationsabfrage-spigotmc
+informedio-catalog-smart-sort
 informedio-catalog-sync
 informerfrk-woo-facebook-messenger
 informigados-duplicate-all
@@ -54008,6 +54095,7 @@ infosniper
 infospica-headless-api
 infotop-ranking-widget
 infovarious-access-trend
+infovarious-blog-card
 infovarious-classic-to-block-converter
 infovarious-countup-timer
 infovarious-image-hover-zoom
@@ -55075,6 +55163,7 @@ intro-animation
 intro-wrapper
 introduce-you
 introlinq
+introtrace
 intrulogiq-security-telemetry
 ints-tour-location-manager
 ints-tour-service-date-selector
@@ -55961,6 +56050,7 @@ jailbreak-disable-json-api
 jaip-page-style
 jajadi-kerktijden
 jajadi-training
+jaklezy-virtual-try-on-for-woocommerce
 jalali-report-in-edd
 jalandhar-table-of-contents
 jalbum-badge
@@ -56157,6 +56247,7 @@ jbl-locator
 jblog-captcha
 jbm-top-salary-jobs-widget
 jbreadcrumb-aink
+jbwebdev-image-format-converter
 jbx-category-columns
 jc-ajax-comment
 jc-ajax-search-for-woocommerce
@@ -56440,6 +56531,7 @@ jiali-user-bookmarks
 jiangqie-free-mini-program
 jiangqie-official-website-mini-program
 jiaoliuping
+jias-content-audit
 jiathis
 jiathis-sharefollowlikebookmark-buttons
 jibber-chat
@@ -56850,6 +56942,7 @@ josie-api
 jot-data-manager
 jotcast-live-chats
 jotform-ai-chatbot
+jotform-countdown-timer
 jotform-feedback-button
 jotform-integration
 jotform-oembed
@@ -56861,6 +56954,7 @@ jotlinks-like-button
 joturl-link-shortener
 jotwing
 joudisoft-general-wp-mobile-application
+jour-tempo
 journal-scribe
 journalai
 journalist-ai
@@ -57638,6 +57732,7 @@ kainoto-webhook-for-contact-form-7
 kaira-site-chat
 kairii-sale-calendar
 kairomi
+kairopop
 kairos-labs-wise-bank-transfer-for-woocommerce
 kairoseth-ai-transparency
 kaitora-affiliate-system
@@ -57794,6 +57889,7 @@ karrya-field-service-management-system
 karsaz-cashback
 kartapay-payment-gateway
 kartenlegen-gpl
+kartix-card2card
 kartly-sidecart-for-woocommerce
 kartodesk-for-woocommerce
 karustory
@@ -57857,6 +57953,7 @@ kau-boys-opensearch
 kaudo-bulk-post-export
 kauf-auf-rechnung-inkl-bonitaetspruefung-sahu-media
 kauthar-ai
+kavach-anti-fraud-for-woocommerce
 kavach-security-headers
 kavchat
 kavel-ai-image-generator
@@ -58082,6 +58179,7 @@ kenzap-team-members-gutenberg-blocks
 kenzap-timeline
 kenzap-timetable
 keon-toolset
+kepixel-server-side-tracking-for-woocommerce
 keptify
 keral-patels-amazon-wordpress-plugin
 kerishna-shop-migrator
@@ -58239,6 +58337,7 @@ khan-kluay02
 khan-video-ads
 khaos-control-cloud-connector-for-woocommerce
 khaos-quotes
+khatt-al-quran
 khattam
 khattat-arabic-fonts
 khaz-fr
@@ -58353,6 +58452,7 @@ kin-icon-picker
 kin-visitantes
 kina-shortlink-converter
 kind-blocks
+kind-of-lost-roth-conversion-calculator
 kind-of-lost-route-optimizer-for-woocommerce
 kind-site-framework
 kinda-seo-manager
@@ -58431,6 +58531,7 @@ kipphard-back-in-stock
 kipphard-gdpr-webfonts
 kippt-widget
 kips-sync
+kipwise-agent-for-woocommerce
 kira-studio
 kirabackup
 kirapay
@@ -58664,6 +58765,7 @@ klyp-contact-form-7-to-hubspot
 klyroaudit-website-health-seo-audit
 klyvanta-companion
 km-404-redirect-manager
+km-digital-marketing-project-finance-manager
 km-resource-grid
 km-showhide
 kma-relativeurl
@@ -58864,6 +58966,7 @@ kona-instagram-feed-for-gutenberg
 konami-easter-egg
 koncerdiva-core
 koneek-multi-provider-ai-gateway
+konek-qr
 konetpay-payment-gateway-for-woocommerce
 konfirmi
 konformia-shop-prufung
@@ -58954,6 +59057,7 @@ korefactu
 korisec
 korizo
 korporacja-kurierska
+korsholm-broken-link-finder
 korta
 kortech-doc-editor
 kortech-shieldora
@@ -58969,6 +59073,7 @@ kosteams-payments-for-yandex
 kostenlose-immobilienbewertung-lead-generator
 kostenlose-kreditkarten-anbieter
 kostenlose-sms-senden-plugin
+kostyart-typo
 kosubmit-portal-lite
 kotae
 kotae-ai
@@ -59004,6 +59109,7 @@ koz-donate-stats
 koz-seo-core
 koz-site-bridge
 koz-static-translate
+koz-suite-control-center
 koz-translate-diagnostics
 koz-url-only-comment-spam
 kozec-seo
@@ -59058,6 +59164,7 @@ krd-salesbooster
 krea3-client-for-citykomi
 krea3-publisher-for-panneaupocket
 kreativ-broken-image-finder
+kreativ-link-audit-suggestions
 kreativ-report-broken-link
 kreativ-smart-related-posts
 kreativmail-for-woocommerce
@@ -59099,6 +59206,7 @@ krok-llms-transit
 krokedil-ecster-pay-for-woocommerce
 krokedil-paysoncheckout-20-for-woocommerce
 krom-automation
+krompago
 kronarc-review-collector
 kronokod-kalkulator
 kronolog-extension-audit-log
@@ -59409,6 +59517,7 @@ laiser-tag-insights
 laiser-tag-plus
 lajka-particles-for-elementor
 laju-custom-options-woocommerce
+lakesidedigital-cost-of-goods-profit
 lakesidedigital-product-safety-info-gpsr
 lakshmi-features
 lalamove
@@ -59811,6 +59920,7 @@ latex-for-wordpess
 latex2html
 latin-now
 latin1-to-utf-8
+latinaonline-chat
 latipay-for-woo
 latitude-interest-free-gateway-for-woocommerce
 latitude-pay-genoa-pay-integrations
@@ -59854,6 +59964,7 @@ launchpage-app-importer
 launchrock
 launchsnap-db-for-enfold
 launchveil
+launchvik
 launchwp
 lauro-socializer
 lauryn-widget-suite-for-elementor
@@ -59862,6 +59973,7 @@ lava-ajax-search
 lava-bp-post
 lava-directory-manager
 lava-real-estate-manager
+lavacards-break-pages
 lavalamp-menu
 lavalinx
 laveem-nutrition-label
@@ -59903,6 +60015,7 @@ layers-13th-month-pay-calculator
 layers-doc-embed
 layersync-conversion-tracking
 layerworks-ai-chatbot
+layo-dashboard-toolkit
 layoodwapi-for-woocommerce
 layout-engine
 layout-foundry-gang-sheets
@@ -60514,6 +60627,7 @@ lestari
 lestis-booking-engine
 lestvica
 lesuto-chameleon-commerce
+lesuto-render-engine
 let-it-bill-for-woocommerce
 let-it-rain
 let-it-snow
@@ -61218,6 +61332,7 @@ lingenio-translation-service
 linger-ai-bridge-for-openai-compatible-apis
 lingmo-translator
 lingo
+lingo-dev
 lingo-translation
 lingocanvas
 lingoeducation
@@ -61383,6 +61498,7 @@ linkaffilia
 linkafilia
 linkajlink
 linkam-share-button
+linkastra
 linkauthority-partners
 linkbee-links-converter
 linkbird-content-marketing
@@ -61570,6 +61686,7 @@ linkvane
 linkvault-connect
 linkveri
 linkvertise-script-api
+linkvyn-image-studio
 linkwash
 linkwelove
 linkwithin
@@ -61603,6 +61720,7 @@ linxypass
 lion-parcel
 lion-social-share
 lion-systems-bank-transfers-for-spei
+lion-systems-privacy-notice-for-mexico
 lionrapid-translation
 liosfera-order-diagnostics
 liosfera-product-units
@@ -61813,6 +61931,7 @@ listsaver
 listsearch
 listshine-signup-forms
 liststrap
+listvetted-email-verification
 listyourevent-easy-event-listing
 litcommerce
 litcommerce-feed
@@ -61849,6 +61968,7 @@ litextension-data-migration-to-woocommerce
 litextension-magento-to-woocommerce-migration
 litextension-phpurchase-to-woocommerce-migration
 lithe-course
+liti-booking-lite
 liti-feed-lite
 litlyx-analytics
 lito-blogcard
@@ -62423,6 +62543,8 @@ localreach-form-monitor
 localseomap-for-elementor
 localsitebuilder-tipping
 localtime
+localtools-eu-einvoice-for-woocommerce
+localtools-studio-accessibility-audit
 locate-me
 locateandfilter
 locateanything
@@ -62541,6 +62663,7 @@ logbook
 logbook-feed
 logcloud
 logdash-activity-log
+logestechs-for-woocommerce
 logfile-debugger
 logged-ai
 logged-in
@@ -63095,6 +63218,7 @@ lottiefiles
 lotto
 lottoland-earnings-figures-widget
 lotusa-price-campaigns-for-woocommerce
+lotusa-product-creator-for-woocommerce
 lotusa-store-chat-for-woocommerce
 louder-campaignlist
 louder-petition
@@ -63171,6 +63295,7 @@ loycott-loyalty
 loylap-gift-cards
 loymaxapp
 loystar-woocommerce-loyalty-program
+loyvo-for-woocommerce
 lp-content-manager
 lp-estimated-reading-time
 lp-express-shipping-method-for-woocommerce
@@ -63503,6 +63628,7 @@ lycosmix-video-embed
 lyket-like-buttons
 lym-wp-popup
 lymos-smtp-email
+lyn-price
 lynbro-accessibility-checker
 lynbro-cookie-consent
 lynbro-danadresse
@@ -64373,6 +64499,7 @@ malsift
 maltehuebner-critical-mass
 malviya-asset-optimizer-woocommerce
 malvyn-ai-video-generator
+malvyn-sell-ai-videos
 malware-finder
 malware-scanner
 malwarefinder
@@ -64528,6 +64655,7 @@ manny-wenas-redirect-manager
 manny-wenas-seo
 manofweb-mobile-apps
 manojsprinix-category-filter-for-woocommerce
+manojsprinix-elements
 manoknygalt-ads
 manova-ai-sales-assistant
 manpreetdev-mail-designer-for-contact-form-7
@@ -65379,6 +65507,7 @@ maze-product-options
 maze-smtp
 mazeguard-security
 mazen-seo-connector
+mazenture-auto-poster
 mazeworld-force-login
 mazi-rest-apis
 mazing-ar-shortcode
@@ -65578,6 +65707,7 @@ me2day-widget
 meacodes-accessibility-tools
 meadow-credentials
 meadow-pages
+meaichat-live-chat
 meal-planner
 meal-planner-pro
 meal-tracker
@@ -66420,6 +66550,7 @@ mephivio-robots-llms
 mephivio-sommaire
 mepire
 mer-fiskalizacija
+meraf-automated-blogger
 meraku-ai-summarizer
 merc-theme-mod-import
 mercado
@@ -66442,6 +66573,7 @@ merchant-buddy
 merchant-center-reviews-for-woocommerce
 merchant-e-solutions
 merchant-feed-booster-lite-for-woocommerce
+merchant-listing-schema-for-woocommerce
 merchant-ops-console-for-woocommerce
 merchant-transaction-portal
 merchant-wiki-seo-audit
@@ -66482,6 +66614,7 @@ merhaba-babos
 meridesk-support
 meridian-digital-cjenik-i-sidrena-cijena
 meridian-one-features
+meridian-quote-requests
 merit-enquiries
 meritocracy
 merkeq-relay
@@ -68208,6 +68341,7 @@ model-xtractor-class-diagram-viewer
 modelgain-agent-readiness-audit
 modelgain-crm-abilities
 modelgain-email-failure-monitor
+modelgain-event-abilities
 modelgain-multilingual-abilities
 modelgain-php-security-monitor
 modelgain-queue-health-for-action-scheduler
@@ -68532,6 +68666,7 @@ monkeyindexer-url-backlink-indexer
 monkeyman-rewrite-analyzer
 monki-publisher
 monkstash-pay
+monnify-for-the-events-calendar
 monnify-official
 monnify-payment-gateway
 mono-checkout
@@ -68543,6 +68678,7 @@ monocle
 monocontact-forms
 monoedge-booking-ordering
 monogram
+monok-sync
 monoloq
 monolytics
 monopay
@@ -68751,6 +68887,7 @@ morphic
 morphii
 morphing-portals
 morpos-for-woocommerce
+morsea
 mortar
 mortar-consent
 mortgage
@@ -68865,6 +69002,7 @@ motivational-wp
 motivationstipps-zitate
 motive-commerce-search
 motivision
+motmaen-smart-discount-manager
 motoki-spacing-controller
 motopress
 motopress-appointment-lite
@@ -69077,6 +69215,7 @@ mpress-hide-from-search
 mpress-image-refresh
 mpress-menu-wormhole
 mprm-menu-cart
+mps-payments-for-woocommerce
 mpsindex
 mpulse-real-user-measurement
 mpwizard
@@ -69137,6 +69276,7 @@ mrw-web-design-simple-tinymce
 mrz-display-post-exp
 mrz-gift-lists-exp
 mrz-maps-exp
+mrz-pop-up-exp
 mrz-product-filter-exp
 mrz-social
 ms-301-redirect-manager
@@ -69256,6 +69396,7 @@ mtm-ai-link-generator
 mtm-html-to-markdown
 mtmo-b-v
 mtouch-quiz
+mtp-reading-tracker
 mtphr-galleries
 mtphr-members
 mtphr-shortcodes
@@ -69329,6 +69470,7 @@ muki-tag-cloud
 mulch
 mulino-file-show
 mulipay-payments-for-woocommerce
+mulla-payments
 mulllhausens-secure-links
 mullweg-de
 muloqot-top-panel
@@ -69866,6 +70008,7 @@ muslim-door
 muslim-prayer-time-bd
 muslim-prayer-times
 muslims-bright-organization
+musomo-quote
 musopress-discography
 must-have-pages
 must-read
@@ -70606,6 +70749,7 @@ mymspcalc
 myna-for-wordpress
 mynaturevista
 mynaturevista-chat-buttons
+mynaturevista-social-proof
 mynew-registration-lockdown
 mynewsdesk
 mynote-admin
@@ -71126,6 +71270,7 @@ navilytics-heatmaps-and-user-recordings
 navipix
 naviplus-menu-builder
 navis-documentcloud
+navistri-pap
 navitree-html-sitemap
 navitto
 navmenu-addon-for-elementor
@@ -72228,6 +72373,7 @@ nftndx-io-embed
 ng-animated-slider
 ng-gallery-optimizer-modified
 ng-lazyload
+ng-location-shipping
 ng-mail2telegram
 ng-secret-link
 ng-woo-moedelo-org-integration
@@ -72423,6 +72569,7 @@ nictitate-toolkit
 nictiz-toolkit
 nidora-b2b-quote-lists
 nidora-course-reviews
+nidora-nightly-stays
 niebagatelni-original-image-repair
 nietzsche
 nif-num-de-contribuinte-portugues-for-woocommerce
@@ -73206,6 +73353,7 @@ notice-vault
 noticebar-sticky-banner-block
 noticeboard
 noticeboard-wp
+noticecommander-lite
 noticecraft
 noticeh
 noticenudge
@@ -73420,6 +73568,7 @@ noveldesign-store-directory
 novelience-accessible-tabs
 novelience-password-change-alerts
 novelience-redirects
+novelience-scheduled-campaigns
 novelist
 novellaire-connect
 noventum-fake-order-protection
@@ -73695,6 +73844,7 @@ nuno-sarmento-social-icons
 nuno-youtube-videos-cpt
 nuntium
 nuoria-service-booking-appointments
+nur-graph-kit
 nurego-wp
 nurelm-get-posts
 nurevo-webmcp
@@ -74064,6 +74214,7 @@ odise
 odiseo-seo-bridge
 odk-call-action
 odlinks
+odluka
 odnoklasniki-share-button
 odoo-contact
 odpochat-ai-chatbot
@@ -74317,6 +74468,7 @@ okibako-ai
 okito-cookie-consent
 oklada-miesiecznika-programista
 okleone-backups
+okm-co2-meter
 okm-lobo-admin
 okm-open-closed-indicator
 oko-original-landing-tracker
@@ -74391,6 +74543,7 @@ oliverodev-media-audit
 olivery
 olivewp-companion
 oll-cielo-checkout
+ollet-wallet-for-woocommerce
 ollicom-form-builder
 ollie-menu-designer
 ollinewsroom
@@ -74858,10 +75011,12 @@ onlinefotka-product-order-filters
 onlinefotka-schema-markup
 onlinefotka-smtp-mail
 onlinefotka-split-merge-duplicate-orders
+onlinehiztesti
 onlinelivesupport-crm-messaging-notifications
 onlinemenukaart
 onlist
 onloader
+onlure-attribution
 only-admin-access
 only-admins
 only-allow-administrators
@@ -76019,6 +76174,7 @@ otisai
 otkazpro
 otm-accessibly
 oto-shipping-gateway
+otoiawase-andspace
 otomatik-pdf-goruntuleyici
 ototsugu-connector
 otp-add-on-for-booking-calendar
@@ -76259,6 +76415,7 @@ ownpay-payment-gateway
 ownyourblog-banner-widget
 owt-one-word-translator
 ox-petcare-booking
+ox-spa-wellness-booking
 oxapay
 oxapay-crypto-gateway-for-paid-memberships-pro
 oxapay-crypto-payment-gateway-for-gravity-forms
@@ -76414,6 +76571,7 @@ p2p-electronic-cash-payments-for-woocommerce
 p2p-slides
 p2p-social-networker
 p2p-wpml
+p2p4me-publisher
 p2pconverter
 p2pforge
 p3-profiler
@@ -76433,6 +76591,7 @@ pabilo-payment-gateway-for-woocommerce
 pablo-career
 pablo-lightweight-storefront-templates
 pablo-measurecart-lite
+pablo-rotem-chess-studio
 pac-form-bridge-for-formidable-forms
 pac-order-bridge-for-woocommerce
 pac-products-bridge-for-woocommerce
@@ -76665,6 +76824,7 @@ page-preloader-transition
 page-presentation-shortcode
 page-preview
 page-progress-bar
+page-pros-connect
 page-protection
 page-publish-start-end-date
 page-rank
@@ -76809,6 +76969,7 @@ pageproofer
 pageprotectpro
 pagepulse
 pager-widget
+pagerail
 pagerank
 pagerank-button
 pagerank-checker
@@ -76922,6 +77083,7 @@ paiement-acleec-pour-wordpress
 paiement-par-carte-dahabia-et-cib-for-woocommerce
 paiement-wave-senegal
 paiementpro-for-give
+paiera-stablecoin-checkout
 painless-analytics
 paint-color-insert-tool
 paint-kit
@@ -76996,6 +77158,7 @@ pandora-cloud-monitoring
 pandora-feeds-for-wordpress
 pandora-fms-wp
 panegyric
+panel-loom-07
 panel-my-blog
 panelalpha-migrator
 panelhelper
@@ -79263,6 +79426,7 @@ picignite
 pick-giveaway-winner
 pick-it-para-woocommerce
 pick-n-post-quote
+picked-by-agents
 picker
 pickingpal-for-woocommerce
 pickit
@@ -79372,6 +79536,7 @@ pierre314r-local-taxonomy-indexer
 pierres-wordspew
 pierview-agent-analytics
 pievid-custom-login
+piffling-backgrounds
 piflasa
 piforge-ai-generation-blog-image
 pig-latin-for-japanese
@@ -79779,6 +79944,7 @@ pixellize-form-database
 pixellize-image-optimizer
 pixellize-site-issue-scanner
 pixellize-url-metadata-exporter
+pixello-before-after
 pixelmole-campaign-scheduler
 pixelmole-follow-up-emails
 pixelnest-blocks
@@ -80494,6 +80660,7 @@ plugnition-restock-alerts-for-woocommerce
 plugnmeet
 plugnosis
 plugnova-link-shortener-qr
+plugnrank
 plugonix-health-monitor
 plugopolis-shipping-center
 plugospeed
@@ -80865,6 +81032,7 @@ policydesk
 polipress
 poliris
 polish-lyric-generator
+polisis-action
 polite-ifier
 politica-de-privacidad-10
 political-profiler-by-electnext
@@ -81018,6 +81186,7 @@ popcustoms-integration-for-woocommerce
 poper
 popeye
 popforms-lite
+pophonest
 popify-sales-pop-ups
 popliup
 poplogin
@@ -82535,6 +82704,7 @@ pppt
 ppress
 pps-floating-product-tab-navigation
 pps-guarantee-box
+pps-product-benefit-bullets
 pps-product-gallery-controls
 ppshipping
 ppublimarking
@@ -82752,6 +82922,7 @@ premium-seo-pack
 premium-seo-pack-light-version
 premium-social-login-app
 premium-testimonials
+premiumpress-directory
 premiuum-content-monetization
 premmerce
 premmerce-dev-tools
@@ -83205,6 +83376,7 @@ prime-timeline
 prime-transit-booking-widget
 prime9ai-campaign-sender
 primebible
+primeforms-ai-forms
 primekit-addons
 primekit-blocks
 primelogin-pro
@@ -84137,7 +84309,9 @@ projects-manager-for-github
 projects-postype
 projects-showroom
 projectsfile-restaurant-ordering
+projectstudios-intent-prefetch
 projekktor-html5-video-extensions-and-shortcodes
+projelio
 projeqt
 proleadsai
 prolific
@@ -84582,6 +84756,7 @@ ptd-gtfs-schedules
 ptengine-real-time-web-analytics-and-heatmap
 pterotype
 ptest-personality-tests-for-wordpress
+pti-link-health-auditor
 pti-store-locator
 ptis-cool-snow
 ptis-hidden-field-antispam-for-comment
@@ -85077,6 +85252,7 @@ pxlr-widget-options
 pxp-press
 pyai-click-to-talk
 pycoreweb-ai-meta-generator
+pycoreweb-optimizer
 pygment-it
 pygments-for-wordpress
 pyh-ads
@@ -85182,6 +85358,7 @@ qe-seo-handyman
 qe-ultimate-blocks
 qeado-tracking
 qeemat-connect
+qelka
 qeltra-gateway-for-securesoftpay
 qenta-checkout-seamless
 qentra-site-agent
@@ -85650,6 +85827,7 @@ question-generator
 questioner-share
 questionnaire
 questionnaire-builder
+questionnaire-hustlai-lab
 questionpro-surveys
 questionpunk
 questions
@@ -86030,6 +86208,7 @@ quiet-link-checker
 quiet-seo
 quiet-update-emails
 quietbeat
+quietlatch-columns
 quietlatch-spam-guard
 quietly
 quietly-insights
@@ -86365,6 +86544,7 @@ radaraddress-for-acymailing
 radaraddress-for-contact-form-7
 radaraddress-for-fluent-forms
 radaraddress-for-gravity-forms
+radaraddress-for-mailpoet
 radaraddress-for-ninja-forms
 radaraddress-for-woocommerce
 radaraddress-for-wpforms
@@ -86523,6 +86703,7 @@ ramcode-fast-orders-for-woocommerce
 ramerlabs-supplier-info-manager
 ramesh-expandable-text-toggle-elementor
 rami-favicon-app-icons
+rami-news-showcase
 ramisa-online-chat
 raml-console
 rampa-statement-badge
@@ -87204,6 +87385,7 @@ rd-fontawesome
 rd-hover-effects
 rd-performance-toolkit
 rd-products-no-api-for-amazon
+rd-quiz
 rd-wapp
 rd-wc-enhanced-order-notes
 rd-wc-order-modifier
@@ -87345,6 +87527,7 @@ reader-community
 reader-mode
 reader-news
 readercount
+readerflag-report-this-content-button
 readernova-reading-mode
 readerr
 readers-from-rss-2-blog
@@ -88227,6 +88410,7 @@ redirects-for-htaccess
 redirects-for-wp
 redirectto
 redirex
+redirhub-redirects
 redis-cache
 redis-object-cache
 redis-woo-dynamic-pricing-and-discounts
@@ -88713,6 +88897,7 @@ relvato
 relyo
 relyo-conforme
 relywp-store-credit-wallet
+relywp-wishlists
 remag
 remaily
 remaintenance
@@ -89328,6 +89513,7 @@ replya-chat
 replyan-ai
 replybash
 replybox
+replyhour-ai-chat-assistant
 replyit-chat-widget
 replymail
 replyme
@@ -90807,6 +90993,7 @@ rm-smart-redirects
 rm-szlif
 rm-wpcf7-recaptcha-defer
 rm24-product-search
+rm24-product-tab-optimizer
 rm24-swiss-invoices-delivery-notes
 rm24-text-replacer
 rmdm-barra-brasil
@@ -90815,6 +91002,7 @@ rmgcaptcha-math-guard
 rmj-event-flow
 rmoov-link-removal
 rms-ai-content-seo
+rms-backup
 rms-interaction
 rms-smtp
 rms-translate
@@ -91565,6 +91753,7 @@ rsvpmaker-widget
 rswpthemes-update-cart-on-checkout-for-woocommerce
 rt-advanced-order-reports
 rt-auction-product-for-woocommerce
+rt-bank-transfer-checkout
 rt-carousel
 rt-chat-analytics
 rt-connect-webhooks
@@ -91789,6 +91978,7 @@ rustolat
 rusty-image-share
 rusty-top-bar
 rut-chileno-con-validacion
+rutery-delivery-for-woocommerce
 ruth
 rutube-embed
 rutube-widum-player
@@ -92222,6 +92412,7 @@ sales-igniter-rentals-bookings-lite
 sales-improver
 sales-inventory-emails-for-woocommerce
 sales-layer-wp-microsites
+sales-lens
 sales-manager-for-woocommerce
 sales-manager-scheduler-for-woocommerce
 sales-map-for-woocommerce
@@ -92433,6 +92624,7 @@ sanghare-margin-analytics-for-woocommerce
 sango
 saniglyph-svg
 sanil-ads-kit
+sanil-booking-kit
 sanirtech-lead-chat-forms
 sanitize-cyrillic
 sanitize-db
@@ -92541,6 +92733,7 @@ satollo-mcpservers
 satollo-monitor
 satoshipay
 sattive-svg-studio
+sattleme-for-woocommerce
 satu-extensions
 saturday-night
 saturday-site-blocker
@@ -92667,6 +92860,7 @@ says-something-else
 sayso-for-good
 sayso-rewards
 sayssomethingelse
+saystok-for-woocommerce
 saz-order-notifier-for-woocommerce
 sazcancel-auto-cancel-on-hold-orders
 sazcod-order-confirmation-for-woocommerce
@@ -92762,6 +92956,7 @@ sc-thrive-automator
 sc-to-top
 sc-vue
 sc3s
+scaboo-for-woocommerce
 scairato-ai-content-chat
 scalable-sitemaps
 scalable-vector-graphics-svg
@@ -92781,6 +92976,7 @@ scaler-automated-advertising
 scalinghawk-smooth-scroll
 scalooper-traffic-insights
 scalpel-source-code-cleaner
+scamfend-fake-captcha-checker
 scan-external-links
 scan-my-wp
 scan-to-login
@@ -93333,6 +93529,7 @@ scrubbill
 scrubline
 scrubwell
 scrumptious
+scruter-analytics
 scruter-cmp
 scrutoscope
 scry-search
@@ -93639,6 +93836,7 @@ searchpro
 searchrelevance
 searchreplace
 searchreviews
+searchsmith
 searchterms-tagging-2
 searchus
 searchvesa
@@ -94359,6 +94557,7 @@ sendtomp
 sendtonews-oembed
 sendtosms-sharing-button-for-jetpack
 sendtrace-shipments
+sendu
 sendwithus
 sendwp
 sendy
@@ -95062,6 +95261,7 @@ sessioncam
 sessionhunt
 sessionquota
 sessions
+sessivue
 set-a-time-appointment-scheduling
 set-admin-colour-on-staging-and-dev
 set-all-first-images-as-featured
@@ -95550,6 +95750,7 @@ sharpen-resized-images
 sharplaunch-property-search-engine
 sharpspring-connector
 sharpspring-magic-trick
+sharptail-chat-for-supporthub-tg
 shashin
 shashin-permalinks
 shashura-mobile-money-for-camptix
@@ -95560,6 +95761,7 @@ shauns-wp-query-shortcode
 shawesome-contextual-404
 shawesome-robots-txt
 shawn-code-highlighter
+shawn-english-notes
 shayanweb-admin-fontchanger
 shazite-seo-content-optimizer
 shbd-custom-content-widget
@@ -96762,6 +96964,7 @@ si-2fa-login-security
 si-captcha-for-wordpress
 si-contact-form
 si-fast-product-importer
+si-geographical-traffic-analysis
 si-magnifier
 si-rating-review
 sia-retail
@@ -96943,6 +97146,7 @@ sign-up-list
 sign-up-sheets
 signal-beam
 signal-flags
+signalcheckerhq-calculators
 signalfire-expire-content
 signalfire-reading-estimator
 signalgrid
@@ -99336,6 +99540,7 @@ sitebrief
 sitebrief-monitor
 sitebuilder-dynamic-components
 siteby-verification
+sitebyter-drop-stack
 sitebyter-image-optimizer
 sitecare-builder-tools-for-breakdance
 sitecare-file-permissions
@@ -99436,6 +99641,7 @@ sitemetrics-by-codengine
 sitemigra
 sitemile-social-icons-widget
 sitemile-terms-of-use-agree
+sitemostra-ai-website-redesign
 sitemovr
 sitenivo
 sitenotice-generator
@@ -99766,6 +99972,7 @@ skylabely-product-feed
 skylang-auto-translator
 skylarkads
 skylight-chat-ai-web-widget
+skymiis-feedback
 skynet
 skynet-accessibility-widget
 skynet-malaysia
@@ -100759,10 +100966,12 @@ smartphone-news
 smartphone-switcher
 smartpik
 smartpoints-lockers-acs
+smartpos-fraud-checker-courier-and-risk-screening
 smartpost-templates
 smartpress
 smartpress-pro
 smartpro-database-optimiser-cleaner
+smartproductlens
 smartproductseo-cart-activity-tracker-for-woocommerce
 smartproductseo-generator
 smartproductseo-internal-link-opportunities
@@ -101060,6 +101269,7 @@ smstunnel-for-cf7
 smstunnel-for-the-events-calendar
 smstunnel-for-woocommerce
 smstunnel-for-wpforms
+smstunnel-notifications-for-formidable-forms
 smstunnel-notifications-for-gravity-forms
 smstunnel-notifications-for-ninja-forms
 smsvio-pro-woocommerce
@@ -102031,6 +102241,7 @@ softicon-poll
 softicon-ready-made-template
 softicon-related-posts
 softicon-sheet-sync-for-woocommerce
+softicon-splat-viewer
 softicon-store-locator
 softicon-virtual-tour
 softinn-booking-engine
@@ -102227,6 +102438,7 @@ somethumb-contact-information-widget
 somethumb-email-format-for-advanced-custom-fields
 somethumb-login-identity
 somethumb-ph-num-disp-for-advanced-custom-fields
+somethumb-simple-event-calendar
 somewhere-search-box
 sommelier-chatbox-wine-recommendation-widget-for-woocommerce
 sommelierx-wine-pairing
@@ -102840,6 +103052,7 @@ speedship-myunishippers-rating
 speedsize-ai-image-optimizer
 speedspark
 speedtest-pro
+speedup-meta-tables
 speedup-optimization
 speedupessentials
 speedvitals-rum
@@ -103097,6 +103310,7 @@ sposcor-basketball
 sposcor-core
 sposcor-padel
 sposcor-soccer
+sposcor-volleyball
 spostarbust
 spot-hit
 spot-map
@@ -103500,6 +103714,7 @@ stackla
 stackla-simple-embed
 stacklabs-simple-form-builder
 stacklar-forms
+stackmime-forms
 stackmover-lite
 stackoverflow
 stackoverflow-answers-widget
@@ -104409,6 +104624,7 @@ store-sync-for-woocommerce
 store-toolkit-for-wp-e-commerce
 storeaccountant
 storeagent-ai-for-woocommerce
+storearmory-order-check-for-woocommerce
 storearmory-waitlist-for-woocommerce
 storebird-ai-chat-for-woocommerce
 storeblock
@@ -104823,6 +105039,7 @@ style-buddy
 style-commentluv
 style-extension-for-open-social
 style-genre
+style-guard-for-elementor
 style-guide-checker
 style-it
 style-kit-switcher-for-elementor
@@ -105870,6 +106087,7 @@ svigent-tools
 svisciano-light-dark-theme-mode
 svisciano-snowfall-effect
 svmpforge-product-feed-for-woocommerce
+svmpforge-product-sync-for-woocommerce
 svn-auto-upgrade
 svn-updater
 svn-upgrade
@@ -106116,6 +106334,7 @@ swissai-click-to-call
 swissphone-select-for-gravityforms
 swissqr
 swisssuite-ai
+swissunihockey-web-components
 switch-adsense
 switch-core
 switch-cta-box
@@ -106327,6 +106546,7 @@ synoptic-visual-form-builder
 synoptic-web-designer-best-design-tool
 synoveo
 synq-video
+synqslot-scheduling-widget
 syntatis-feature-flipper
 syntax
 syntax-code-highlighter-highlightjs
@@ -106665,6 +106885,7 @@ tac-theme-authentication-checker
 taca-taca
 tacet-share
 tachcard-payments-gateway-for-woocommerce
+tacito-for-woocommerce
 tackquote
 tacksuite-chat
 tackthis
@@ -106992,6 +107213,7 @@ tallyvane-feed-pixel-for-chatgpt-ads
 tallyvane-pixel-for-applovin-ads
 tallyvane-stock-runway
 taloscan-site-guardian
+talqia
 talvune-decimal-cart-stock-for-woocommerce
 taly-shop-now-pay-later
 tamara-checkout
@@ -107128,6 +107350,7 @@ targetpilot
 targetpop
 targetscore-calendar
 targetsms-ru-contact-form-7
+targt-landed
 tariffuxx
 tarifvergleich-plugin-strom
 tarikul-hotel-booking-manager
@@ -107318,6 +107541,7 @@ taxonomy-widget
 taxonomymanager
 taxpack-canada
 taxproof-coupons-for-woocommerce
+taxten-fatura-entegratoru
 taxually
 taxus-advanced-search
 taxvoice
@@ -107605,6 +107829,7 @@ technical-support
 technicalhimanshu-chatconnect
 technicality-google-analytics
 technikelfe-unused-media-finder
+techno-smarter-chat-order-flow-for-woocommerce
 technodrome-ai-content-assistant
 technohelps-image-optimizer
 technohelps-smart-folders
@@ -107728,6 +107953,7 @@ tekserve-single-post-shortcode
 tekserve-testimonials
 tekservix-messaging-gateway
 tekservix-sms-gora
+tekuno-media-audit
 tel-link-obfuscate
 tel-publish
 telaalbums
@@ -107812,6 +108038,7 @@ template-editor
 template-events-calendar
 template-file-name-debugger
 template-for-custom-post-types
+template-handover-notes
 template-help-featured-templates
 template-inventory
 template-kit-export
@@ -109909,6 +110136,7 @@ tiviclick-live-video-chat
 tivwp-demia-check-prerequisites
 tivwp-dm-development-manager
 tivwp-email
+tivy-add-ons-matrix-for-yith-product-add-ons
 tivy-popular-posts
 tivy-product-sales-stock-report-for-woocommerce
 tivy-sage-adept-tools-connector
@@ -110215,6 +110443,7 @@ tomi-menu
 tomi-page-tagging
 tomikup-wishlist
 tomjesch-ai-blog-writer
+tomofont
 tomparis-youtube-widget
 tomparisde-twitchtv-widget
 toms-guide-download
@@ -110294,6 +110523,7 @@ toolsfors3
 toolshot-player
 toolstruthsocial
 toolszu-ai-bot-access-manager
+toolszu-analytics
 toolszu-image-optimizer
 toolszu-link-shortener
 toolszu-pdf-embedder-viewer
@@ -110325,6 +110555,7 @@ toostis-widget
 toot
 tootiemedia-allergen-menu-matrix
 tootpress
+toowl
 top-10
 top-10-posts
 top-10-tagesgeld
@@ -111314,6 +111545,7 @@ trooinbound-form-insights-for-contact-form-7
 tropipay-gateway-for-woocommerce
 tropratik-e-facture
 tropratik-shop-guardian
+tropship-for-woocommerce
 trott-bailey-family-smart-tv-feed
 troublelens-conflict-detector
 troubleshooting
@@ -111492,6 +111724,7 @@ tryba-for-gravity-forms
 tryba-for-wc
 trybit-crypto-payment-gateway
 trydemo-sandbox-publisher
+tryftly
 tryhair-ai-virtual-wig-try-on
 tryhair-hairstyle-try-on
 trylle-virtual-try-on
@@ -112606,6 +112839,7 @@ tyresaddict-woo-tyre-custom-metadata
 tyresaddict-woo-tyre-product-filter
 tyresaddict-ymm-product-filter
 tyrone-the-wp-watchdog
+tystudio-eigyo-guard
 tystudio-kessai-guard
 tyxo
 tyxo-monitoring
@@ -112758,6 +112992,7 @@ uf-google-analytics-plugin
 ufave-social-bookmarking-widget
 ufaver-social-bookmarker
 ufhealth-require-image-alt-tags
+ufirstmail
 ufolite
 ug-portofolio
 ugc-comments
@@ -115081,6 +115316,7 @@ vefflipbox
 vefmultibooking
 vefmusic
 vefpresskit
+vefri-connect
 vegas-fullscreen-background-slider
 vegavend-merchant-connector
 vegax-support
@@ -115991,6 +116227,7 @@ vine-embed
 vine-ma
 vine-master
 vinh-xd-form-notifications-for-zalo-oa
+vinhxd-car-colors-360
 vinhxd-lead-tracking
 viniideas-accessibility-content-assistant
 vinilogy-covers
@@ -116453,6 +116690,7 @@ vivio-swift
 vivistats-widget
 vivocha-activation-tool
 vivokey-openid-connect
+vivosis-for-woocommerce
 vivtiger-image-resizer
 vivus-svg-animation
 vixie-for-woocommerce
@@ -116521,6 +116759,7 @@ vladimir-speed-optimizer
 vlam-a-post
 vleks-woocommerce
 vlibras-widget
+vlideas-download-ticket
 vlink-broken-links-scout
 vltd-simple-courier-tracking-number-for-woocommerce
 vluxeo-ticker
@@ -116691,6 +116930,7 @@ voordemensen
 vooro-funciones
 vooro-wp-funciones
 vootouch
+voozin
 vora-elements
 vora-smtp
 vorelo-job-board
@@ -117072,6 +117312,7 @@ waldbrandgefahrenstufen
 walee-tracking
 walili-pricing-table
 waline-notifications-for-woocommerce
+walio-loyalty-cards
 walk-around-the-world
 walk-score
 walkably
@@ -117188,6 +117429,7 @@ warcraftfeed
 warder-cookie-consent
 wardivex
 wardpair
+wardrobe-designer-embed
 wards-print-designer-lite
 wardy65-lucy-omega-affiliate-tools
 waref-forms
@@ -117338,6 +117580,7 @@ wayaquick-for-woocommerce
 wayby
 wayfinder
 wayl-checkout
+wayliss-booking
 waymark
 waymender
 wayn-countries-visited-widget
@@ -118333,6 +118576,7 @@ web-2-sms
 web-20-google-maps-lite
 web-accessibility-by-accesstive
 web-administrator-user-role
+web-alchemy-content-faq
 web-alchemy-image-carousel
 web-alchemy-product-slug-transliteration
 web-analytics-with-cloudflare
@@ -118481,6 +118725,7 @@ web3-token-gate
 web3-wallet-login
 web3-wp
 web357-cookie-consent-manager
+web357-email-activity-monitor
 web357-fix-404-error-links
 web357-mail-connect-for-microsoft-outlook-365
 web357-smtp-connect-for-gmail
@@ -118680,6 +118925,7 @@ webfydev-duplicate-media-guard
 webgains-ads-widget
 webgears-ai-blog-publisher
 webgears-ai-product-describer-for-woocommerce
+webgeeksmedia-ai-semantic-internal-links
 webgems-tile-manager-for-woocommerce
 webglobe-purge-cache
 webglobe-yegon-purge-cache
@@ -118752,6 +118998,7 @@ webkoding-configmate
 webkoding-product-schema-crawl-audit
 webkoding-shopkit-connect
 webkoding-stock-sync-for-square
+webkul-ai-conversation-assistant
 weblab-popup-suite
 weblab-suite-pwa
 weblake-parcello
@@ -119386,6 +119633,7 @@ wepupil-ranker
 werbewolke-login
 werdana-social-login-google-yandex-auth
 werecover-wendi
+wereldkundig-for-gravity-forms
 wereviews
 werin-draft
 werk-aan-de-muur
@@ -132674,6 +132922,7 @@ wptweetbutton
 wptweetimporter
 wptweetthis
 wptwins-detective
+wptwins-guard
 wptwit
 wptwitbox
 wptwitterwidget
@@ -132873,6 +133122,7 @@ ws-fast-image-optimizer-bulk-compress
 ws-force-login-page
 ws-form
 ws-gateway-for-paypro-global
+ws-gateway-for-polar
 ws-google-plus-widget
 ws-google-webmaster-tools
 ws-header-cleaner
@@ -133875,6 +134125,7 @@ yds-puan-hesaplaması
 yds-support-ticket-system
 ye-old-pirate
 yeahpop
+yeapp-mail-connect
 year-progress-bar
 year-remaining
 year-shortcode
@@ -133890,6 +134141,7 @@ yeblon-qr-code-generator
 yedekalma
 yedpay-for-woocommerce
 yee-account-switcher
+yee-address-book
 yee3dprint
 yeecommerce-conditional-checkout-for-woocommerce
 yeediscounts
@@ -133917,6 +134169,7 @@ yellen-payment-gateway-for-woocommerce
 yellohu-for-woocommerce
 yellow-bitcoin-payment-for-woocommerce
 yellow-location
+yellow-mark-snow
 yellow-pages-reviews
 yellow-pencil-visual-theme-customizer
 yellow-schedule
@@ -135048,6 +135301,7 @@ zestard-easy-donation
 zestard-product-size-chart
 zestard-social-photo-feeds
 zestatix
+zestly-studio
 zestmoney-widget
 zestpush-web-push-notifications
 zesty-custom-post-types-for-paid-memberships-pro
@@ -135408,6 +135662,7 @@ zorad-kategorie
 zoramatch-widget
 zoranga-woocommerce-payment-gateway
 zorem-ai-agent-connector
+zorem-delivery-timeline-for-woocommerce
 zorko
 zoro-lite
 zoro-slider
@@ -135423,6 +135678,7 @@ zotpress
 zotto-payments
 zottopay
 zotya-htaccess-protect
+zou-schedule-to-private
 zouti
 zoventic-geo
 zoventic-invoices
