@@ -1,3 +1,4 @@
+import csv
 import sys
 
 import requests
@@ -5,6 +6,8 @@ from bs4 import BeautifulSoup
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import unquote
+
+from chart import render_chart, summarize
 
 URL = "https://plugins.svn.wordpress.org/"
 # Identify as a tool, not a browser: browser User-Agents get a JavaScript
@@ -17,6 +20,22 @@ ROOT = Path(__file__).resolve().parents[1]
 
 PLUGINS_FILE = ROOT / "plugins.txt"
 README_FILE = ROOT / "README.md"
+HISTORY_FILE = ROOT / "history.csv"
+CHART_DIR = ROOT / "assets"
+
+def update_history(day, count):
+    """Record the day's total in history.csv and return every (date, count) row."""
+    history = {}
+    if HISTORY_FILE.exists():
+        with HISTORY_FILE.open(newline="", encoding="utf-8") as f:
+            history = {row["date"]: int(row["plugins"]) for row in csv.DictReader(f)}
+    history[day] = count
+    rows = sorted(history.items())
+    with HISTORY_FILE.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(["date", "plugins"])
+        writer.writerows(rows)
+    return rows
 
 def main():
     headers = {"User-Agent": USER_AGENT}
@@ -55,6 +74,12 @@ def main():
 
     updated = datetime.utcnow().strftime("%Y-%m-%d")
 
+    history = update_history(updated, plugin_count)
+    CHART_DIR.mkdir(exist_ok=True)
+    for theme in ("light", "dark"):
+        chart_file = CHART_DIR / f"plugin-count-{theme}.svg"
+        chart_file.write_text(render_chart(history, theme), encoding="utf-8")
+
     README_FILE.write_text(
         f"""# WordPress Plugin Wordlist
 
@@ -67,6 +92,15 @@ A continuously updated wordlist of WordPress plugin slugs derived from the offic
 **Total entries:** {plugin_count:,}
 
 Last updated: {updated}
+
+## Growth
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/plugin-count-dark.svg">
+  <img src="assets/plugin-count-light.svg" alt="{summarize(history)}">
+</picture>
+
+Daily totals are in [history.csv](history.csv).
 """
     )
 

@@ -37,6 +37,6 @@ jobs:
           fi
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
-          git add plugins.txt README.md
+          git add plugins.txt README.md history.csv assets
           git commit -m "Update WordPress plugin wordlist"
           git push
