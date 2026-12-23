@@ -1,3 +1,5 @@
+import sys
+
 import requests
 from bs4 import BeautifulSoup
 from datetime import datetime
@@ -5,15 +7,19 @@ from pathlib import Path
 from urllib.parse import unquote
 
 URL = "https://plugins.svn.wordpress.org/"
+# Identify as a tool, not a browser: browser User-Agents get a JavaScript
+# "confirm you are human" challenge (HTTP 403) that a script cannot pass.
+USER_AGENT = "plugin-wordlist-updater/1.0"
+# Refuse to overwrite the wordlist if the new list is smaller than this
+# fraction of the existing one (a block or challenge page parses to ~nothing).
+MIN_KEEP_RATIO = 0.95
 ROOT = Path(__file__).resolve().parents[1]
 
 PLUGINS_FILE = ROOT / "plugins.txt"
 README_FILE = ROOT / "README.md"
 
 def main():
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
-    }
+    headers = {"User-Agent": USER_AGENT}
     resp = requests.get(URL, headers=headers, timeout=30)
     resp.raise_for_status()
 
@@ -35,6 +41,15 @@ def main():
 
     plugins = sorted(plugins)
     plugin_count = len(plugins)
+
+    previous_count = 0
+    if PLUGINS_FILE.exists():
+        previous_count = sum(1 for line in PLUGINS_FILE.read_bytes().splitlines() if line)
+    if plugin_count == 0 or plugin_count < previous_count * MIN_KEEP_RATIO:
+        sys.exit(
+            f"Refusing to update: parsed {plugin_count:,} plugins but the existing "
+            f"list has {previous_count:,}. The source may be blocked or have changed."
+        )
 
     PLUGINS_FILE.write_text("\n".join(plugins) + "\n")
 
