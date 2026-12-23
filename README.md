@@ -6,6 +6,6 @@ A continuously updated wordlist of WordPress plugin slugs derived from the offic
 - One plugin per line
 - Intended for security testing and research
 
-**Total entries:** 138,831
+**Total entries:** 139,013
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
